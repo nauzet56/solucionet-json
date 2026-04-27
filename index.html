@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Solucionet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Solucionet</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Proyectos</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Soluciones Digitales Lanzarote</h1>
+            <p>Especialistas en desarrollo web y software a medida.</p>
+            <button onclick="cargarProyectos()" class="btn">Cargar Proyectos JSON</button>
+        </div>
+    </section>
+
+    <section id="proyectos-json" class="admin-section">
+        <h2>Proyectos desde JSON</h2>
+        <div id="lista-proyectos"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
