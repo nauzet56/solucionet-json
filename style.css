@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #ff8800;
+    color: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+}
+
+.hero {
+    height: 350px;
+    background-color: #ffa500;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: white;
+    color: #ff8800;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.admin-section {
+    padding: 40px;
+    text-align: center;
+}
+
+#lista-proyectos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.card-proyecto {
+    width: 250px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-top: 5px solid #ff8800;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
